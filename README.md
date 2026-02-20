@@ -42,6 +42,11 @@ The plugin works automatically—just quit Obsidian and your tabs will be closed
 
 You can also use the command palette (`Cmd/Ctrl + P`) and search for **Close all tabs now** to clear tabs on demand.
 
+
+## Inspiration
+
+This plugin was built in response to a request by u/Vukers07 in [this Reddit thread](https://www.reddit.com/r/ObsidianMD/comments/1r8vw0w/anyone_have_a_plugin_request/) — auto-closing all tabs on exit.
+
 ## License
 
 MIT

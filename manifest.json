@@ -3,7 +3,7 @@
   "name": "Close All Tabs on Exit",
   "version": "1.0.0",
   "minAppVersion": "0.15.0",
-  "description": "Automatically close all open tabs when quitting Obsidian, with options to keep pinned tabs and open a startup note.",
+  "description": "Automatically close all open tabs when quitting the app, with options to keep pinned tabs and open a startup note.",
   "author": "Cody Bontecou",
   "authorUrl": "https://github.com/CodyBontecou",
   "isDesktopOnly": false
